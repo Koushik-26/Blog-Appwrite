@@ -1,12 +1,54 @@
-# React + Vite
+# 📝 Blog Appwrite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack **Blogging Platform** built with **React, Redux, Appwrite, and Tailwind CSS**.  
+This project allows users to create, edit, and delete blog posts with authentication & secure data management powered by Appwrite.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
+- 🔐 **Authentication** (Sign up, Login, Logout)  
+- 📰 **CRUD Operations** for blog posts (Create, Read, Update, Delete)  
+- 🎨 **Responsive UI** with Tailwind CSS  
+- ⚡ **Protected Routes** with React Router  
+- 🗄 **Appwrite Integration** for database & authentication  
+- 🛡 **Role-based Access** (only post authors can edit/delete their content)  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Tech Stack
+- **Frontend**: React, Redux Toolkit, React Router, Tailwind CSS  
+- **Backend**: Appwrite (Self-hosted or Cloud)  
+- **State Management**: Redux Toolkit  
+- **Deployment**: Vercel / Netlify (Frontend), Appwrite Cloud (Backend)  
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/Koushik-26/Blog-Appwrite.git
+cd Blog-Appwrite
+npm install
+
+Configure Appwrite
+
+Create a new Appwrite Project
+
+Set up:
+
+Authentication (Email/Password)
+
+Database & Collections for blog posts
+
+Copy your Project ID, Database ID, and Collection ID
+
+Update .env file with:
+
+
+VITE_APPWRITE_URL=your-appwrite-endpoint
+VITE_APPWRITE_PROJECT_ID=your-project-id
+VITE_APPWRITE_DATABASE_ID=your-database-id
+VITE_APPWRITE_COLLECTION_ID=your-collection-id
+
+npm run dev
