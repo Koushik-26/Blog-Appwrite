@@ -1,5 +1,5 @@
 import React from 'react'
-import SignupComponent from '../../components/Signup';
+import SignupComponent from '../components/Signup';
 
 function Signup() {
   return (
